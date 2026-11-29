@@ -1,0 +1,11 @@
+{
+  "extends": "eslint-config-egg",
+  "root": true,
+  "rules": {
+    "camelcase": "off",
+    "no-unsafe-finally": "off",
+    "font-family-no-missing-generic-family-keyword": "off",
+    "unicorn/filename-case": "off",
+    "quotes": ["error", "single"]
+  }
+}
